@@ -331,7 +331,16 @@ The application supports different business categories.
 All demonstration prices and business details should be treated as sample information unless independently verified.
 
 ---
+## Screenshots
 
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Sharma Bakery Website
+![Sharma Bakery](docs/screenshots/bakery-website.png)
+
+### GlowUp Beauty Salon Website
+![GlowUp Salon](docs/screenshots/salon-website.png)
 ## Security Considerations
 
 Security is an important part of the application.
