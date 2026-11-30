@@ -338,9 +338,12 @@ All demonstration prices and business details should be treated as sample inform
 
 ### Sharma Bakery Website
 ![Sharma Bakery](docs/screenshots/bakery-website.png)
+![Sharma Bakery](docs/screenshots/bakery-website-offer.png)
 
 ### GlowUp Beauty Salon Website
 ![GlowUp Salon](docs/screenshots/salon-website.png)
+![GlowUp Salon](docs/screenshots/salon-price.png)
+![GlowUp Salon](docs/screenshots/salon-contact.png)
 ## Security Considerations
 
 Security is an important part of the application.
